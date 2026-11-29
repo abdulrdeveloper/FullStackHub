@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+03-chat-history.json
+*.log
+.DS_Store
